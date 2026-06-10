@@ -1,0 +1,13 @@
+build/
+out/
+cmake-build-*/
+.vs/
+.vscode/
+*.user
+*.suo
+*.vcxproj.user
+*.exe
+*.dll
+*.pdb
+*.obj
+*.zip
