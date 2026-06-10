@@ -6,7 +6,7 @@ Proiectul este o scena 3D nocturna intr-o padure cu zapada, copaci animati, licu
 
 ## Demo
 
-<video src="https://github.com/Recordbraker/egc-tema3-firefly-forest/raw/main/assets/demo/demo-tema3.mp4" controls width="100%" preload="metadata">
+<video controls width="100%" preload="metadata" src="https://raw.githubusercontent.com/Recordbraker/egc-tema3-firefly-forest/main/assets/demo/demo-tema3.mp4">
   Demo Tema 3
 </video>
 
